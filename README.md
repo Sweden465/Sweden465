@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hello, I'm Sweden465 💻
 
-<!--
-**Sweden465/Sweden465** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile developer who big on jazz
 
-Here are some ideas to get you started:
+> Howdy, I'm a data analyst. Linux and self-hosting. Enjoys cats. 💻 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- 🎯 Interested in distributed systems and automation
+- 🔭 Currently building my dotfiles
+- 📍 Based in Cork, Ireland
+- 🗣️ Speaks English & Lithuanian
+
+### Currently
+
+- 🔨 Building a tool that scratches my own itch
+- 📚 Learning Swift and Go
+
+### Toolbox
+
+`Python & SQL` · `Lua` · `Python & FastAPI` · `Kotlin` · `TypeScript` · `Rust & Linux`
+
+### Off-screen
+
+Into language learning and origami. Trying to keep the plants alive.
